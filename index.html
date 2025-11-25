@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>invoice</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+   <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>Invoice Management</h1>
+            <div class="header-actions">
+                <div class="search-box">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Search invoices...">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar - Filters -->
+        <aside class="sidebar">
+            <h2>Filters</h2>
+
+            <div class="filter-group">
+                <label>
+                    <input type="checkbox" checked>
+                    <span>All Invoices</span>
+                </label>
+            </div>
+
+            <div class="filter-divider"></div>
+
+            <div class="filter-group">
+                <label>
+                    <input type="checkbox" checked>
+                    <span>Paid</span>
+                </label>
+                <label>
+                    <input type="checkbox" checked>
+                    <span>Pending</span>
+                </label>
+                <label>
+                    <input type="checkbox" checked>
+                    <span>Overdue</span>
+                </label>
+            </div>
+
+            <div class="filter-divider"></div>
+
+            <div class="filter-group">
+                <h2 style="margin-bottom: 1rem;">Amount Range</h2>
+                <label>
+                    <input type="checkbox" checked>
+                    <span>$0 - $1,000</span>
+                </label>
+                <label>
+                    <input type="checkbox" checked>
+                    <span>$1,000 - $5,000</span>
+                </label>
+                <label>
+                    <input type="checkbox" checked>
+                    <span>$5,000+</span>
+                </label>
+            </div>
+
+            <div class="filter-divider"></div>
+
+            <div class="filter-group">
+                <div class="filter-stat">
+                    <span class="filter-stat-label">Total</span>
+                    <span class="filter-stat-value">$125,450</span>
+                </div>
+                <div class="filter-stat">
+                    <span class="filter-stat-label">Invoices</span>
+                    <span class="filter-stat-value">24</span>
+                </div>
+                <div class="filter-stat">
+                    <span class="filter-stat-label">Pending</span>
+                    <span class="filter-stat-value">$28,900</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content - Invoice List -->
+        <main class="main-content">
+            <table class="invoice-table">
+                <thead class="table-header">
+                    <tr>
+                        <th style="width: 15%">Invoice ID</th>
+                        <th style="width: 25%">Client</th>
+                        <th style="width: 15%">Amount</th>
+                        <th style="width: 15%">Due Date</th>
+                        <th style="width: 15%">Status</th>
+                        <th style="width: 15%">Actions</th>
+                    </tr>
+                </thead>
+                <tbody class="table-body">
+                    <tr>
+                        <td><span class="invoice-id">#INV-001</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Acme Corporation</span>
+                                <span class="client-name-secondary">contact@acme.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$5,240.00</td>
+                        <td class="due-date">Nov 15, 2024</td>
+                        <td><span class="status-badge status-paid"><span class="status-dot"></span>Paid</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-002</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">TechStart Inc</span>
+                                <span class="client-name-secondary">billing@techstart.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$3,850.50</td>
+                        <td class="due-date">Dec 01, 2024</td>
+                        <td><span class="status-badge status-pending"><span class="status-dot"></span>Pending</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-003</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Global Solutions</span>
+                                <span class="client-name-secondary">finance@globalsol.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$12,500.00</td>
+                        <td class="due-date">Oct 20, 2024</td>
+                        <td><span class="status-badge status-overdue"><span class="status-dot"></span>Overdue</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-004</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Innovate Labs</span>
+                                <span class="client-name-secondary">ap@innovatelabs.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$7,920.00</td>
+                        <td class="due-date">Nov 22, 2024</td>
+                        <td><span class="status-badge status-pending"><span class="status-dot"></span>Pending</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-005</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Creative Studio</span>
+                                <span class="client-name-secondary">invoices@creativestudio.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$4,100.00</td>
+                        <td class="due-date">Nov 10, 2024</td>
+                        <td><span class="status-badge status-paid"><span class="status-dot"></span>Paid</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-006</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Enterprise Corp</span>
+                                <span class="client-name-secondary">payments@enterprisecorp.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$18,650.00</td>
+                        <td class="due-date">Dec 05, 2024</td>
+                        <td><span class="status-badge status-pending"><span class="status-dot"></span>Pending</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-007</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Blue Wave Agency</span>
+                                <span class="client-name-secondary">billing@bluewaveagency.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$6,340.00</td>
+                        <td class="due-date">Nov 18, 2024</td>
+                        <td><span class="status-badge status-paid"><span class="status-dot"></span>Paid</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                    <tr>
+                        <td><span class="invoice-id">#INV-008</span></td>
+                        <td>
+                            <div class="client-name">
+                                <span class="client-name-primary">Digital Ventures</span>
+                                <span class="client-name-secondary">finance@digitalventures.com</span>
+                            </div>
+                        </td>
+                        <td class="amount">$9,290.00</td>
+                        <td class="due-date">Oct 28, 2024</td>
+                        <td><span class="status-badge status-overdue"><span class="status-dot"></span>Overdue</span></td>
+                        <td><a href="#" class="invoice-id" style="text-decoration: underline;">View</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+
+        <!-- Detail Panel - Invoice Preview -->
+        <aside class="detail-panel">
+            <div class="detail-header">
+                <h3>Invoice Details</h3>
+                <div class="detail-invoice-id">#INV-006</div>
+            </div>
+
+            <div class="detail-section">
+                <div class="detail-label">Client</div>
+                <div class="detail-value">Enterprise Corp</div>
+                <div style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.5rem;">payments@enterprisecorp.com</div>
+            </div>
+
+            <div class="detail-section">
+                <div class="detail-label">Billing Address</div>
+                <div class="detail-value">123 Business Street</div>
+                <div style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.5rem;">San Francisco, CA 94102</div>
+            </div>
+
+            <div class="detail-section">
+                <div class="detail-label">Invoice Date</div>
+                <div class="detail-value">November 5, 2024</div>
+            </div>
+
+            <div class="detail-section">
+                <div class="detail-label">Due Date</div>
+                <div class="detail-value">December 5, 2024</div>
+                <div style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.5rem;">20 days remaining</div>
+            </div>
+
+            <div class="detail-section">
+                <div class="detail-label">Current Status</div>
+                <div style="margin-top: 0.5rem;">
+                    <span class="status-badge status-pending"><span class="status-dot"></span>Pending</span>
+                </div>
+            </div>
+
+            <div class="detail-section">
+                <div class="detail-summary">
+                    <div class="summary-item">
+                        <div class="summary-label">Subtotal</div>
+                        <div class="summary-value">$18,500</div>
+                    </div>
+                    <div class="summary-item">
+                        <div class="summary-label">Tax (8%)</div>
+                        <div class="summary-value">$1,480</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-section">
+                <div class="summary-item" style="grid-column: 1 / -1; background-color: #f0f9ff; border: 1px solid rgba(14, 165, 233, 0.2);">
+                    <div class="summary-label">Total Amount Due</div>
+                    <div class="summary-value" style="color: var(--secondary); font-size: 1.875rem;">$18,650.00</div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-primary">Mark as Paid</button>
+                <button class="btn btn-secondary">Download</button>
+            </div>
+        </aside>
+    </div> 
+</body>
+</html>
